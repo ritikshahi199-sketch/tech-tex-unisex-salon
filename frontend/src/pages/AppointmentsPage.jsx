@@ -1,3 +1,16 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Plus, ExternalLink, Calendar as CalIcon, Trash2, MessageSquare } from "lucide-react";
@@ -68,7 +81,7 @@ export default function AppointmentsPage() {
       onBranchChange={setSelectedBranch}
     >
       <div className="toolbar-row">
-        <Link to="/book" className="btn-outline"><CalIcon size={16} /> Public Website Booking</Link>
+      
         <button className="btn-primary" onClick={() => setShowNew(!showNew)}>
           <Plus size={16} /> {showNew ? "Close Form" : "New Walk-in / Booking"}
         </button>

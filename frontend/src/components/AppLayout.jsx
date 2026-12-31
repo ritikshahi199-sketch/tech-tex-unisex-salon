@@ -84,14 +84,7 @@ export default function AppLayout({ title, subtitle, branches = [], selectedBran
           })}
 
           <p className="nav-section-label" style={{ marginTop: 18 }}>PUBLIC &amp; SUPPORT</p>
-          <Link to="/book" className="sidebar-link" onClick={() => setSidebarOpen(false)}>
-            <Globe size={18} />
-            <span>Website Booking</span>
-          </Link>
-          <Link to="/demo" className="sidebar-link" onClick={() => setSidebarOpen(false)}>
-            <Sparkles size={18} />
-            <span>Get Started / Demo</span>
-          </Link>
+        
           <div className="sidebar-contact-box">
             <strong>Admin Contact</strong>
             <span>+91 7237042741</span>

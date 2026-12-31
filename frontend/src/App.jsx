@@ -15,7 +15,7 @@ import InventoryPage from "./pages/InventoryPage";
 import ReportsPage from "./pages/ReportsPage";
 import PublicBookingPage from "./pages/PublicBookingPage";
 import LiveQueuePage from "./pages/LiveQueuePage";
-import DemoRequestPage from "./pages/DemoRequestPage";
+
 
 function Protected({ roles, children }) {
   const auth = getAuth();
@@ -34,8 +34,7 @@ export default function App() {
       <Route path="/login" element={<LoginPage />} />
       <Route path="/book" element={<PublicBookingPage />} />
       <Route path="/q/:code" element={<LiveQueuePage />} />
-      <Route path="/demo" element={<DemoRequestPage />} />
-
+      
       <Route path="/customer-dashboard" element={<Protected roles={["customer"]}><CustomerDashboardPage /></Protected>} />
       <Route path="/dashboard" element={<Protected roles={["owner", "manager", "reception"]}><DashboardPage /></Protected>} />
       <Route path="/appointments" element={<Protected roles={["owner", "manager", "reception"]}><AppointmentsPage /></Protected>} />

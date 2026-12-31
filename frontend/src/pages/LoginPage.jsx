@@ -140,14 +140,6 @@ export default function LoginPage() {
             <span><Mail size={14} /> ritikshahi199@gmail.com</span>
           </div>
 
-          <div className="login-public-links">
-            <Link to="/book" className="login-pill-link">
-              <Globe size={15} /> Website Booking
-            </Link>
-            <Link to="/demo" className="login-pill-link">
-              <Sparkles size={15} /> Get Started / Request Demo
-            </Link>
-          </div>
         </div>
 
         {/* Right Form Panel */}
