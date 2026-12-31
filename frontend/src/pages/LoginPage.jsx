@@ -120,7 +120,7 @@ export default function LoginPage() {
         <div className="login-hero">
           <div className="login-brand-row">
             <div className="login-logo-icon">
-              <Scissors size={26} color="#dc2626" />
+              <Scissors size={26} color="#fc4120" />
             </div>
             <div>
               <h1>TECH-TEX</h1>
@@ -176,7 +176,7 @@ export default function LoginPage() {
           {mode === "customer_signin" && (
             <form onSubmit={handleCustomerSignIn}>
               <div className="login-card-head">
-                <ShieldCheck size={22} color="#dc2626" />
+                <ShieldCheck size={22} color="#f01111" />
                 <div>
                   <h2>Customer Sign In</h2>
                   <p>Apna mobile number aur password daal kar apna salon dashboard kholein</p>
