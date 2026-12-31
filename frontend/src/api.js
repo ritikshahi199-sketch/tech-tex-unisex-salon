@@ -1,6 +1,6 @@
 import { saveMessageToFirebase, saveStaffNotificationToFirebase } from "./firebase";
 
-const API = "/api";
+const API = "https://tech-tex-unisex-salon-backend.onrender.com";
 
 export function getAuth() {
   try {
